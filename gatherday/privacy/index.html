@@ -27,7 +27,7 @@
 <h2>1. Information kept on your phone</h2>
 <ul>
   <li><strong>Calendar events.</strong> If you allow calendar access, Gatherday reads events from the calendars you choose so it can show when you are busy. Copies are stored only inside the app on your phone and are never sent to us.</li>
-  <li><strong>Adding to your calendar.</strong> If you turn this on, Gatherday writes your schedules and confirmed meetings to the calendar you choose. That calendar's account (for example Google or iCloud) may sync them under its own terms.</li>
+  <li><strong>Adding to your calendar.</strong> If you choose to add a schedule, or turn on adding confirmed meetings, Gatherday writes it to your phone's calendar. That calendar's account (for example Google or iCloud) may sync it under its own terms, and Gatherday will not delete it for you.</li>
   <li><strong>Your own entries.</strong> Schedules you type in, meetings you create or answer, and settings such as language and time zone.</li>
 </ul>
 <p>Calendar access is optional. You can turn it off in your phone's settings. Turning it off does not remove copies already imported; delete them in the app or uninstall the app.</p>
@@ -37,7 +37,7 @@
 <ul>
   <li><strong>From the host:</strong> meeting title and type, date range, time slots, an optional response deadline, the meeting's time zone, and the confirmed date if one is chosen.</li>
   <li><strong>From each guest:</strong> the nickname they type and their availability for each date and time slot.</li>
-  <li><strong>Technical data:</strong> random access keys for the invite, host and response links (stored only as one-way hashes), a one-way hash of a random device key used to limit each device to 50 meetings, status and timestamps.</li>
+  <li><strong>Technical data:</strong> random access keys for the invite, host and response links (stored only as one-way hashes), a one-way hash of a random device key used to limit each device to 50 meetings, records used to safely retry a submission, status and timestamps.</li>
 </ul>
 <p>We never receive your calendar events, their titles, places, notes or exact times. We do not collect names, email addresses, phone numbers, contacts, location or advertising IDs.</p>
 <p>Your IP address is used briefly in memory to block excessive requests and is not saved in our database. Our hosting providers may keep standard access logs for a short time.</p>
@@ -48,9 +48,10 @@
 
 <h2>4. How we use information</h2>
 <p>Only to run meeting coordination: showing invitations, collecting responses, suggesting dates and preventing abuse. We do not use it for advertising, profiling or training AI models, and we do not sell or rent it.</p>
+<p><strong>Legal basis (EU/UK):</strong> we process this information to provide the meeting coordination you ask for (contract), and our legitimate interest in keeping the service secure and preventing abuse.</p>
 
 <h2>5. Service providers</h2>
-<p>We use these providers to run Gatherday. They process data only on our behalf.</p>
+<p>We use these providers to run Gatherday. They process data only on our behalf, under terms that require them to protect it at least as well as this policy describes. We do not use analytics, advertising or other third-party SDKs.</p>
 <table>
   <tr><th>Provider</th><th>Purpose</th><th>Location</th></tr>
   <tr><td>Render</td><td>Website and server hosting</td><td>Singapore</td></tr>

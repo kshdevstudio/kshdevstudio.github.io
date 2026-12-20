@@ -126,7 +126,7 @@ PRIVACY = f"""
 
 SUPPORT = f"""
 <h1>Support</h1>
-<p>Email <a href="mailto:{EMAIL}">{EMAIL}</a>. We usually reply within 3 business days. Please tell us your phone model and what you saw on screen. Don't send passwords or your calendar.</p>
+<p>Email <a href="mailto:{EMAIL}">{EMAIL}</a>. Please tell us your phone model and what you saw on screen. Don't send passwords or your calendar.</p>
 
 <h2>Frequently asked questions</h2>
 <details open><summary>Do my friends need to install the app?</summary>
@@ -170,7 +170,7 @@ DELETE = f"""
 </ul>
 
 <h2>Ask us to delete it</h2>
-<p>Email <a href="mailto:{EMAIL}?subject=Delete%20my%20Gatherday%20data">{EMAIL}</a> with the subject "Delete my data". Include the invite link, or the meeting title and date and your nickname, so we can find it. We delete it within 30 days, and usually much sooner.</p>
+<p>Email <a href="mailto:{EMAIL}?subject=Delete%20my%20Gatherday%20data">{EMAIL}</a> with the subject "Delete my data". Include the invite link, or the meeting title and date and your nickname, so we can find it. We delete it within 30 days.</p>
 
 <h2>What is not kept</h2>
 <p>After deletion, nothing about the meeting remains in our database. Short-lived logs and backups kept by our hosting providers expire on their regular schedule. Messages you sent in other apps, screenshots and events you added to your own calendar are not controlled by Gatherday; delete them where they are stored.</p>

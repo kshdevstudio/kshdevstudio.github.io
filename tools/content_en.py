@@ -1,6 +1,6 @@
 DEV = "KSH Dev Studio"
 EMAIL = "kshdevstudio@gmail.com"
-UPDATED = "December 20, 2026"
+UPDATED = "December 25, 2026"
 
 HOME = f"""
 <section class="hero">
@@ -65,7 +65,7 @@ PRIVACY = f"""
 <h2>1. Information kept on your phone</h2>
 <ul>
   <li><strong>Calendar events.</strong> If you allow calendar access, Gatherday reads events from the calendars you choose so it can show when you are busy. Copies are stored only inside the app on your phone and are never sent to us.</li>
-  <li><strong>Adding to your calendar.</strong> If you choose to add a schedule, or turn on adding confirmed meetings, Gatherday writes it to your phone's calendar. That calendar's account (for example Google or iCloud) may sync it under its own terms, and Gatherday will not delete it for you.</li>
+  <li><strong>Adding to your calendar.</strong> If you turn on “Add to Calendar automatically” in Settings, Gatherday adds the schedules you create in the app and your confirmed meetings to your phone's default calendar. While it is on, changes and deletions you make in the app are applied there too. Delete past events, and any left after you turn it off or uninstall the app, in your calendar. That calendar's account (for example Google or iCloud) may sync them under its own terms.</li>
   <li><strong>Your own entries.</strong> Schedules you type in, meetings you create or answer, and settings such as language and time zone.</li>
 </ul>
 <p>Calendar access is optional. You can turn it off in your phone's settings. Turning it off does not remove copies already imported; delete them in the app or uninstall the app.</p>
@@ -146,7 +146,7 @@ SUPPORT = f"""
 <details><summary>How do I change the language?</summary>
 <p>In the app, open Settings and choose Language. Invitations open in the language the host uses.</p></details>
 <details><summary>I got a new phone. Where are my meetings?</summary>
-<p>Gatherday has no account, so meetings are stored on the phone that created them. Meetings you made on the website can be moved to the app: on the website choose Settings › Connect to app, or in the app choose Settings › Import web meeting.</p></details>
+<p>Gatherday has no account, so meetings are stored on the phone that created them. Meetings you made on the website can be moved to the app: on the website choose Settings › Connect app, or in the app choose Settings › Import web meeting.</p></details>
 
 <nav class="links">
   <a href="../privacy/">Privacy policy</a>
@@ -165,7 +165,7 @@ DELETE = f"""
 <ul>
   <li><strong>If you created the meeting:</strong> open it in the app or on the website, tap ··· and choose Delete meeting.</li>
   <li><strong>If you answered an invitation:</strong> open the same link on the same phone or browser and choose Withdraw response.</li>
-  <li><strong>Data on your phone:</strong> delete schedules and meetings in the app, or uninstall the app. Your original calendar is not changed.</li>
+  <li><strong>Data on your phone:</strong> delete schedules and meetings in the app, or uninstall the app. Events you imported stay unchanged in your calendar. Events added by “Add to Calendar automatically” are also removed from your calendar when you delete them in the app while it is on, except past events.</li>
   <li><strong>Data in your browser:</strong> clear this site's data in your browser settings.</li>
 </ul>
 
@@ -173,7 +173,7 @@ DELETE = f"""
 <p>Email <a href="mailto:{EMAIL}?subject=Delete%20my%20Gatherday%20data">{EMAIL}</a> with the subject "Delete my data". Include the invite link, or the meeting title and date and your nickname, so we can find it. We delete it within 30 days.</p>
 
 <h2>What is not kept</h2>
-<p>After deletion, nothing about the meeting remains in our database. Short-lived logs and backups kept by our hosting providers expire on their regular schedule. Messages you sent in other apps, screenshots and events you added to your own calendar are not controlled by Gatherday; delete them where they are stored.</p>
+<p>After deletion, nothing about the meeting remains in our database. Short-lived logs and backups kept by our hosting providers expire on their regular schedule. Gatherday can't delete messages you sent in other apps, screenshots, or events left in your calendar after you uninstall the app; delete them where they are stored.</p>
 
 <nav class="links">
   <a href="../privacy/">Privacy policy</a>

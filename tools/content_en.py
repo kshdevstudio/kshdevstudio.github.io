@@ -140,7 +140,7 @@ SUPPORT = f"""
 <details><summary>How do I stop taking responses?</summary>
 <p>Open the meeting, tap ··· and choose Close responses. The link still opens, but friends see only the summary. You can reopen responses from the same menu.</p></details>
 <details><summary>How do I delete a meeting?</summary>
-<p>Open the meeting, tap ··· and choose Delete meeting. This deletes it from our server for everyone. Meetings are also deleted automatically 10 days after they end.</p></details>
+<p>Open the meeting, tap ··· and choose Cancel meeting (Delete meeting once its date has passed). This deletes it from our server for everyone. Meetings are also deleted automatically 10 days after they end.</p></details>
 <details><summary>Which time zone is used?</summary>
 <p>Each meeting uses the time zone of the person who created it, and that time zone is shown on the invitation.</p></details>
 <details><summary>How do I change the language?</summary>
@@ -163,7 +163,7 @@ DELETE = f"""
 
 <h2>Delete it yourself, right away</h2>
 <ul>
-  <li><strong>If you created the meeting:</strong> open it in the app or on the website, tap ··· and choose Delete meeting.</li>
+  <li><strong>If you created the meeting:</strong> open it in the app or on the website, tap ··· and choose Cancel meeting (Delete meeting once its date has passed).</li>
   <li><strong>If you answered an invitation:</strong> open the same link on the same phone or browser and choose Withdraw response.</li>
   <li><strong>Data on your phone:</strong> delete schedules and meetings in the app, or uninstall the app. Events you imported stay unchanged in your calendar. Events added by “Add to Calendar automatically” are also removed from your calendar when you delete them in the app while it is on, except past events.</li>
   <li><strong>Data in your browser:</strong> clear this site's data in your browser settings.</li>
